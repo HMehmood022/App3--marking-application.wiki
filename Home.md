@@ -7,8 +7,6 @@ The application was developed entirely in C#.
 
 ## Designs
 
-
-
 ## Testing
 
 ![image](https://user-images.githubusercontent.com/114756188/226482018-88ad950d-d122-4aa8-9edd-ffc06c5c4719.png) 
@@ -32,9 +30,9 @@ Option 3 shows the students and their converted grades.
 
 Option 4 simply kills the program.
 
-
+# Unit testing
 
 ## Evaluation
 
 This is an application which does as it intends. However, there is room for improvement. 
-For example, I would like to add a feature to find the mean/average grade.
+For example, I would like to add a feature to find the mean/average grade. I would also like to maybe explore including a GUI opposed to just a console output. 
