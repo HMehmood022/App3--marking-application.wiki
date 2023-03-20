@@ -28,6 +28,9 @@ Option 2 displays the students along with their marks.
 
 Option 3 shows the students and their converted grades.
 
+![image](https://user-images.githubusercontent.com/114756188/226484924-0172881b-0469-4d57-8937-15767eb53922.png)
+
+Option 4 simply kills the program.
 
 
 
