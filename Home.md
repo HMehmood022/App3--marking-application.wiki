@@ -5,7 +5,6 @@
 This is an application made by me, Hishaam Mehmood. The application allows tutors to mark their students and convert said mark to a grade.
 The application was developed entirely in C#.
 
-## Designs
 
 ## Testing
 
@@ -30,7 +29,10 @@ Option 3 shows the students and their converted grades.
 
 Option 4 simply kills the program.
 
-# Unit testing
+# Black box testing
+
+![image](https://user-images.githubusercontent.com/114756188/226490855-a358efa7-4746-4bd0-8a57-5b3642aeeb5a.png)
+
 
 ## Evaluation
 
